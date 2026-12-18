@@ -12,16 +12,22 @@
 incy://autorouting/onadd/https://raw.githubusercontent.com/iromna/incy-settings/main/routing/json/ru-split.json
 ```
 
+[⬇️ Установить](https://tinyurl.com/iromna-is-ru-split-auto)
+
 ## Всё
 
 ```text
 incy://autorouting/onadd/https://raw.githubusercontent.com/iromna/incy-settings/main/routing/json/global.json
 ```
 
+[⬇️ Установить](https://tinyurl.com/iromna-is-global-auto)
+
 ## Только заблокированное
 
 ```text
 incy://autorouting/onadd/https://raw.githubusercontent.com/iromna/incy-settings/main/routing/json/ru-blocked-only.json
 ```
+
+[⬇️ Установить](https://tinyurl.com/iromna-is-ru-blocked-only-auto)
 
 [Все профили и настройки](../README.md#профили-маршрутизации)
