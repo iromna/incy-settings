@@ -17,15 +17,14 @@
   "RouteOrder": "block-proxy-direct",
   "FakeDNS": "false",
   "UseChunkFiles": "false",
-  "LastUpdated": "1797552000",
+  "LastUpdated": "1797588102",
   "DirectSites": [
     "geosite:private",
     "geosite:category-public-tracker",
     "geosite:ru-available-only-inside",
     "geosite:category-ru",
     "geosite:deepseek",
-    "geosite:vrchat",
-    "domain:rateyourmusic.com"
+    "geosite:vrchat"
   ],
   "DirectIp": [
     "geoip:private",
