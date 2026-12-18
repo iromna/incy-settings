@@ -1,6 +1,7 @@
 import getpass
 import json
 import re
+import secrets
 import subprocess
 import sys
 from urllib.error import HTTPError
@@ -42,6 +43,7 @@ def main():
         for name, match in zip(profiles, matches):
             existing = BUTTON.match(source, match.end())
             default = f'iromna-is-{name}-' + ('auto' if filename == 'autoupdate.md' else 'v' + version)
+            default += '-' + secrets.token_hex(6)[:11]
             if existing and filename == 'autoupdate.md':
                 default = existing.group().split('tinyurl.com/')[1][:-1]
             alias = input(f'{filename} / {name} [{default}] (skip: -): ').strip() or default
