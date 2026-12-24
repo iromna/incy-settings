@@ -15,6 +15,7 @@ def inline(s):
         tokens.append(v); return f'\x00{len(tokens)-1}\x00'
     s=re.sub(r'`([^`]+)`',lambda m:hold('<code>'+esc(m[1])+'</code>'),s)
     s=re.sub(r'\[([^\]]+)\]\(([^)]+)\)',lambda m:hold('<a href="'+esc(m[2] if m[2].startswith(('https://','#')) else BASE+m[2])+'">'+esc(m[1]).replace('&amp;nbsp;','&nbsp;')+'</a>'),s)
+    s=re.sub(r'<strong><ins>([^<>]+)</ins></strong>',lambda m:hold('<strong><u>'+esc(m[1])+'</u></strong>'),s)
     s=s.replace('<strong>.txt</strong>',hold('<strong>.txt</strong>'))
     s=esc(s).replace('&amp;nbsp;','&nbsp;')
     s=re.sub(r'\*\*(.+?)\*\*',r'<strong>\1</strong>',s)
